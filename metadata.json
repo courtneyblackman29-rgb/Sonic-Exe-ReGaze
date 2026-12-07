@@ -1,0 +1,6 @@
+{
+  "name": "SONIC.EXE — RE:GAZE",
+  "description": "A complete 3D remake of SONIC.EXE RE:GAZE featuring sculpted 3D characters, remastered horror portraits, 6 story acts, solo routes, boss battles, and a level select menu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
